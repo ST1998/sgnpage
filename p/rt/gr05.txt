@@ -1,0 +1,15 @@
+# GridRunner++(2005,J2ME)[Cheeky Wireless]{Llamasoft Ltd.} #
+#        MDL: ??? · RES: 176(?)x220(?) · GV: 1.0.10        #
+#          PLAYED ON: J2ME Loader v1.8.2 (Android)         #
+————————————————————————————————————————————————————————————
+————————————————————————————————————————————————————————————
+( MEANING ) MDL: Phone Model · GV: Game Version
+RES: Screen Resolution · (L)evel · (S)core · (D)ate
+
+1st all-time record ↓
+Best current record
+————————————————————————————————————————————————————————————
+————————————————————————————————————————————————————————————
+L: 1 · S: 0023005 · D: 27/Nov/2026, 16:04 ↓
+L: 3 · S: 1050299 · D: 27/Nov/2026, 22:35
+
