@@ -1,4 +1,4 @@
-### ABOUT             • VERSION: 1.0.0 · sgn98
+### ABOUT             • VERSION: 1.0.1 · sgn98
 • PICTURE: st1998.github.io/sgnpage/p/00/p.png
 • NAME #1/#2/#3: Javadium / J-7347-1 / JavaGeo
 ——————————————————————————————————————————————
@@ -27,21 +27,19 @@ Pubblicato ufficialmente il 4·Dic·2026, in
 onor di mio compleanno
 ——————————————————————————————————————————————
 ### COMMENT SECTION
-• TGRAM(IT):
-• TGRAM(EN):
-• MSTDN(IT):
-• MSTDN(EN):
-• BLUESKY  :
-• LUDOMEDIA:
-• REDDIT   :
+• t.me/SgnKZIt/1386 · t.me/SgnKZEn/348
+• mastodon.uno/@sgn98/117726094755305303
+• mastodon.social/@sgn98/117726086933506496
+• sgn98.bsky.social/post/3n3swlrupts25
+• ludomedia.it/sgn98-35614?v=5911179
+• reddit.com/u/Steveno98/s/VkXFAV2vVi
 ——————————————————————————————————————————————
 ### (HASH)TAGS
 • EN:   java, javascript, js, geo, planet,
-space, meme, demo, travel, trip, free, gratis,
-pass, birthday, space, astronaut, javadium,
-javageo, experience, gift
+meme, demo, travel, trip, free, gratis, pass,
+birthday, space, astronaut, javadium, javageo,
+experience, gift
 • IT:   java, javascript, js, geo, pianeta,
-spazio, meme, demo, viaggio, gita, gratuito,
-gratis, accesso, compleanno, spazio,
-astronauta, javadium, javageo, esperienza,
-regalo
+meme, demo, viaggio, gita, gratuito, gratis,
+accesso, compleanno, spazio, astronauta,
+javadium, javageo, esperienza, regalo
